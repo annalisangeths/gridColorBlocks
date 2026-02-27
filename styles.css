@@ -4,18 +4,15 @@ html, body {
     padding: 0;
 }
 
-/* Main container grid */
 .container {
     width: 100%;
     height: 100%;
     display: grid;
 
-    /* 2 columns, 2 rows */
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
 }
 
-/* Color blocks */
 .red {
     background-color: red;
 }
@@ -28,7 +25,6 @@ html, body {
     background-color: green;
     display: grid;
 
-    /* Nested grid layout */
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     gap: 10px;
@@ -39,10 +35,10 @@ html, body {
     background-color: yellow;
 }
 
-/* Nested grid styling */
 .nested-grid div {
     background-color: white;
     display: flex;
     justify-content: center;
     align-items: center;
+
 }
